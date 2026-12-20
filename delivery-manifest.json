@@ -1,0 +1,41 @@
+{
+  "deliverable": "Rev C native EasyEDA Pro project",
+  "native_project": {
+    "瑞了吗_NFC触启版RevC_嘉立创EDA原生.eprj2": {
+      "bytes": 2125824,
+      "sha256": "4c8f9d131d86c73b7c2c314a029dba1e9e1ab2cbcc2de4f2d49c7c63dc6131be"
+    },
+    "瑞了吗_NFC触启版RevC_嘉立创EDA官方导出.zip": {
+      "bytes": 225031,
+      "sha256": "bb5bea0d82bf6d7c1b5a96fa1f7b6104689338572f9740f3103d4578628f27d7"
+    },
+    "瑞了吗_NFC触启版RevC_双面预览.jpg": {
+      "bytes": 469604,
+      "sha256": "dd99fd566f5609169a99394c6bffcc845d62405fbd05002951ea072b859a5bfa"
+    },
+    "设计说明_RevC_原生EDA_先读我.md": {
+      "bytes": 11732,
+      "sha256": "e77eb959e0a59c3a5c0777c7d5194313929a6d5b54a79f1854b9aaf5f17f739e"
+    }
+  },
+  "official_export": {
+    "producer": "EasyEDA Pro V4.1.128 native eda.pcb_ManufactureData.getGerberFile one-click export",
+    "timestamp_caption": "2026-12-20 16:18:21",
+    "gerber_zip_sha256": "bb5bea0d82bf6d7c1b5a96fa1f7b6104689338572f9740f3103d4578628f27d7"
+  },
+  "checks": {
+    "PyGerber_strict_parse_render_all_layers": true,
+    "GTL_D01_segments": 2409,
+    "GTL_D03_pad_via_flashes": 13,
+    "GTL_vs_intended_IoU": 0.999422,
+    "GBO_native_vs_previous_final_render_binary_IoU": 1.0,
+    "GBO_different_pixels": 0,
+    "NPTH_holes": 1,
+    "PTH_via_holes": 2,
+    "NDEF_AAR_bytes": 49,
+    "Type2_TLV_bytes": 52,
+    "physical_hardware_tested": false,
+    "DRC_full_signoff": false,
+    "coupon_redeemed_or_order_placed": false
+  }
+}

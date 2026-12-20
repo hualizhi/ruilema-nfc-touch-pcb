@@ -1,0 +1,4 @@
+﻿Designator,Part / Value,Package,Mount side,Quantity,Notes
+U1,NXP NT3H2111W0FT1 or NT3H2111W0FT1X (NTAG I2C plus 1k),SO8 / SOIC-8 SOT96-1 3.9mm body 1.27mm pitch,Top inside right title capsule,1,Pure passive RF mode; pin1 LA pin8 LB only; pins2-7 open; gull-wing leads hand-solderable with iron; LCSC C2654859 FT1X variant
+C1,2.2 pF C0G/NP0 +/-0.25pF or +/-5% >=50V,0805,Top inside right title capsule below U1,1,LA-LB parallel fine tuning reserve; may start DNP and tune to measured resonance
+PCB1,Native EasyEDA Pro Rev C 2-layer FR4 1.6mm 1oz blue solder mask white silk OSP or HASL,100x59.3mm rounded body with ear and dia4mm NPTH,Both,1,Native .eprj2 authored in EasyEDA Pro V4.1.128; top centered 4-turn antenna; chip moved away from face to right of title; back invitation unchanged
